@@ -28,10 +28,12 @@
 
 .nwt-prog-text {
   margin: 0;
+  max-width: 820px;
   font-family: 'Work Sans', 'Open Sans', sans-serif;
-  font-size: 1.15rem;
-  line-height: 1.65;
-  color: #33413a;
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #1f2e25;
 }
 
 /* ---------- Grid: one tall card + two stacked cards ---------- */
@@ -172,7 +174,7 @@
   }
 
   .nwt-prog-text {
-    font-size: 1.05rem;
+    font-size: 1.1rem;
   }
 }
 

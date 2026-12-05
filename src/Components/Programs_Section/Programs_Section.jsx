@@ -24,7 +24,12 @@ const Programs_Section = () => {
       <div className="nwt-prog-inner">
         <header className="nwt-prog-intro">
           <h2 className="nwt-prog-heading">{t('home.ourPrograms')}</h2>
-          <p className="nwt-prog-text">{t('home.tagline')}</p>
+          <p className="nwt-prog-text">
+            {t(
+              'home.programsIntro',
+              "Train for the careers that power Cameroon's future. From solar installation and electrical engineering to web design and digital marketing, every program puts real equipment in your hands and builds the skills employers look for."
+            )}
+          </p>
         </header>
 
         <div className="nwt-prog-grid">

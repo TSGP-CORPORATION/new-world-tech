@@ -1,7 +1,8 @@
 {
   "header": {
     "schoolName": "New World Technology Vocational Training",
-    "applyNow": "Apply Now"
+    "applyNow": "Apply Now",
+    "viewPrograms": "View our programs"
   },
   "hero": {
     "slides": [
@@ -154,6 +155,7 @@
       }
     ]
   },
+  "viewPrograms": "View our programs",
   "programDetail": {
     "back": "Back",
     "programDetails": "Program Details",

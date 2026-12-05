@@ -1,7 +1,8 @@
 {
   "header": {
     "schoolName": "New World Technology Formation Professionnelle",
-    "applyNow": "Postuler Maintenant"
+    "applyNow": "Postuler Maintenant",
+    "viewPrograms": "Voir nos programmes"
   },
   "hero": {
     "slides": [

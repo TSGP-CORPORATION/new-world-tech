@@ -5,6 +5,7 @@
     "viewPrograms": "Voir nos programmes"
   },
   "hero": {
+    "heading": "Nous sommes New World Technology",
     "slides": [
       {
         "title": "Énergie Renouvelable",
@@ -95,13 +96,23 @@
   },
   "home": {
     "tagline": "Autonomiser la prochaine génération en Ingénierie! 💡 Formation pratique pour des carrières bien rémunérées en technologie, électricité et énergie solaire. Rejoignez-nous!",
+    "programsIntro": "Formez-vous aux métiers qui font avancer le Cameroun. De l'installation solaire et du génie électrique au design web et au marketing numérique, chaque programme vous met du vrai matériel entre les mains et développe les compétences que recherchent les employeurs.",
     "ourPrograms": "Nos Programmes",
     "viewAllPrograms": "Voir Tous les Programmes"
   },
   "features": {
     "certification": "Qualifications Reconnues par l'Industrie",
+    "certificationDesc": "Terminez votre programme avec une qualification reconnue et un stage structuré auprès de nos partenaires industriels.",
+    "certificationStat": "6",
+    "certificationStatLabel": "Partenaires industriels",
     "practical": "100% Pratique",
-    "flexible": "Flexible et À Votre Rythme"
+    "practicalDesc": "Vous passez votre temps à l'atelier, à câbler, installer et dépanner sur du vrai matériel, pas seulement à lire.",
+    "practicalStat": "100%",
+    "practicalStatLabel": "Formation pratique",
+    "flexible": "Flexible et À Votre Rythme",
+    "flexibleDesc": "Étudiez à votre rythme, avec une scolarité payable en plusieurs versements pour que la formation s'adapte à votre vie et à votre budget.",
+    "flexibleStat": "3",
+    "flexibleStatLabel": "Versements par semestre"
   },
   "history": {
     "heroLabel": "Notre Parcours",
@@ -191,6 +202,9 @@
     "cctvSurveillance": "Vidéosurveillance et CCTV",
     "gpsSystems": "Systèmes GPS",
     "contactInfo": "Nous Contacter",
+    "addressLabel": "Adresse",
+    "phoneLabel": "Téléphone",
+    "hoursLabel": "Horaires",
     "location": "Yaoundé, Région du Centre, Cameroun",
     "phone": "+237 678 58 78 61 ,  +237 640 91 96 99",
     "email": "nwtvtinstitute@gmail.com",
@@ -564,7 +578,7 @@
         "role": "Fondateur & PDG",
         "bio": "Mr. Fuh Rene Che, Fondateur et PDG de l'Institut de Formation Professionnelle New World Technology à Yaoundé, est un professionnel de l'ingénierie chevronné et une figure majeure de l'éducation technologique pratique au Cameroun. Expert dans les systèmes d'énergie solaire, la technologie de surveillance par caméra et le câblage électrique industriel, il a construit une carrière distinguée fondée sur l'innovation, la maîtrise technique et une passion pour l'autonomisation de la jeunesse. Mr. Che a servi pendant cinq ans à l'Université ICT, où il a contribué en tant qu'Ingénieur Électrique en Chef et Maître de conférences au Département d'Énergie Renouvelable. Pendant son mandat, il a travaillé sous la direction de respectés universitaires tels que le Prof. Jeah Emmanuel Pondi, le Rév. Prof. Anyambod Emmanuel Anya et le Prof. Pierre Fonkoua, renforçant davantage son engagement envers l'excellence académique et l'avancement technique. Avec une vision audacieuse de transformer l'avenir de l'éducation en ingénierie, Mr. Fuh Rene Che dirige avec intention, intégrité et une conviction indéboulonnable que les compétences pratiques et l'innovation sont les moteurs clés des opportunités de demain. Grâce à son leadership, l'institut continue de façonner une nouvelle génération de professionnels compétents, confiants et prêts pour l'industrie, préparés à relever les défis d'un monde en évolution.",
         "email": "nwtvtinstitute@gmail.com",
-        "image":"/founder.jpeg",
+        "image": "/founder.jpeg",
         "linkedin": ""
       }
     ],

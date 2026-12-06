@@ -38,7 +38,6 @@ const History = () => {
           alt="History Hero"
           className="history-hero-image"
         />
-        <div className="history-hero-overlay" />
         <div className="history-hero-content">
           <span className="history-hero-label">{t('history.heroLabel')}</span>
           <h1>{t('history.heroTitle')}</h1>

@@ -6,7 +6,7 @@ const baseProgramsData = [
     descKey: "programs.renewableEnergyDesc",
     category: "Energy",
     color: "#1a5f3a",
-    image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=500&h=400&fit=crop",
+    image: "/pract.jpeg",
     durationKey: "programs.duration",
     entryConditionsKey: "programs.entryConditions",
     specialties: [
@@ -21,7 +21,7 @@ const baseProgramsData = [
     descKey: "programs.electricityDesc",
     category: "Energy",
     color: "#1a5f3a",
-    image: "/electric.jpeg",
+    image: "/hero-2.jpeg",
     durationKey: "programs.duration",
     entryConditionsKey: "programs.entryConditions",
     specialties: [

@@ -1,305 +1,196 @@
-.programs-page {
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800;900&family=Work+Sans:wght@400;500&display=swap');
+
+.pg-page {
   width: 100%;
-  display: flex;
-  flex-direction: column;
+  background-color: #ffffff;
+  font-family: 'Work Sans', 'Open Sans', sans-serif;
 }
-.programs-hero {
+
+/* ---------- Hero: nothing is drawn over the photo ---------- */
+.pg-hero {
   position: relative;
   width: 100%;
-  height: 500px;
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-start;
+  height: clamp(320px, 40vw, 460px);
   overflow: hidden;
-}
-
-.programs-hero::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 60%, rgba(0, 0, 0, 0.1) 100%);
-}
-
-.programs-hero .hero-overlay {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  padding: 0 40px 50px;
-}
-
-.programs-hero .hero-content {
-  max-width: 1200px;
-  margin: 0 auto;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.programs-hero h1 {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 3.5rem;
-  font-weight: 700;
-  margin: 0;
-  letter-spacing: -1px;
-  color: #ffffff;
-}
-
-.programs-hero p {
-  font-size: 1.3rem;
-  margin: 0;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.9);
-}
-.programs-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 4rem 2rem;
-  width: 100%;
-}
-.real-world-section {
-  margin-bottom: 3rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.real-world-label {
-  display: inline-block;
-  background-color: #52b788;
-  color: #ffffff;
-  padding: 0.5rem 1rem;
-  border-radius: 4px;
-  font-size: 0.9rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  width: fit-content;
-}
-
-.real-world-section h2 {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 2.5rem;
-  font-weight: 700;
-  color: #1a1a1a;
-  margin: 0;
-  letter-spacing: -0.5px;
-}
-.programs-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 2rem;
-  margin-top: 2rem;
-}
-.program-card {
-  position: relative;
-  border-radius: 0;
-  overflow: hidden;
-  box-shadow: none;
-  transition: all 0.3s ease;
-  cursor: pointer;
-  height: 500px;
-  border-bottom: 4px solid #d32f2f;
-}
-
-.program-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-}
-.program-card::before {
-  content: 'Learn More';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-color: rgba(41, 98, 255, 0.95) 80%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: #ffffff;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  z-index: 20;
-  pointer-events: none;
+  background-color: #14231a;
 }
 
-.program-card:hover::before {
-  opacity: 1;
-}
-
-.program-image-container {
+.pg-hero-image {
   position: absolute;
-  top: 0;
-  left: 0;
+  inset: 0;
   width: 100%;
   height: 100%;
-  overflow: hidden;
-  background-color: #000;
+  object-fit: cover;
 }
 
-.program-image {
+.pg-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 1.5rem;
+  text-align: center;
+}
+
+/* Colours are set explicitly so global h1 / p styles cannot override them */
+.pg-page .pg-hero-content h1 {
+  margin: 0 0 0.75rem;
+  font-family: 'Barlow', 'Arial Black', sans-serif;
+  font-size: clamp(2.4rem, 6.5vw, 4.4rem);
+  font-weight: 900;
+  line-height: 1.05;
+  color: #ffffff;
+  text-shadow:
+    0 2px 3px rgba(0, 0, 0, 0.85),
+    0 0 14px rgba(0, 0, 0, 0.75),
+    0 0 32px rgba(0, 0, 0, 0.55);
+}
+
+.pg-page .pg-hero-content p {
+  margin: 0 auto;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-weight: 500;
+  line-height: 1.5;
+  color: #ffffff;
+  text-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.9),
+    0 0 12px rgba(0, 0, 0, 0.75),
+    0 0 26px rgba(0, 0, 0, 0.55);
+}
+
+/* ---------- Programs ---------- */
+.pg-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 5rem;
+  box-sizing: border-box;
+}
+
+.pg-page .pg-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 2.5rem;
+  font-family: 'Barlow', 'Arial Black', sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #14231a;
+}
+
+.pg-heading::before {
+  content: '';
+  display: block;
+  width: 28px;
+  height: 3px;
+  background-color: #00441b;
+  flex-shrink: 0;
+}
+
+.pg-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.5rem 1.5rem;
+}
+
+.pg-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.pg-card-media {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background-color: #14231a;
+}
+
+.pg-card-media img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.4s ease;
 }
 
-.program-card:hover .program-image {
-  transform: scale(1.05);
-}
-.program-image-container::after {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0) 100%);
-  pointer-events: none;
-}
-.program-card-content {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  padding: 2.5rem 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  z-index: 10;
+.pg-card:hover .pg-card-media img {
+  transform: scale(1.04);
 }
 
-.program-title {
-  font-family: 'Futura', 'Avant Garde Gothic', 'Century Gothic', sans-serif;
-  font-size: 2.5rem;
+.pg-card:focus-visible {
+  outline: 3px solid #95d5b2;
+  outline-offset: 4px;
+}
+
+.pg-page .pg-card h3 {
+  margin: 1rem 0 0.5rem;
+  font-family: 'Barlow', sans-serif;
+  font-size: 1.3rem;
   font-weight: 700;
-  color: #ffffff;
-  margin: 0;
-  line-height: 1.2;
-}
-.program-info {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  color: #ffffff;
-  font-size: 1.1rem;
+  line-height: 1.25;
+  color: #14231a;
 }
 
-.program-specialties {
-  font-weight: 400;
-  color: #ffffff;
-  font-size: 1.1rem;
+.pg-card:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
-.program-format {
+.pg-page .pg-card-meta {
   display: flex;
   align-items: center;
-  color: #ffffff;
-  font-weight: 400;
-  font-size: 1.1rem;
+  gap: 0.6rem;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #00441b;
 }
 
-.program-format::before {
-  content: '';
-  display: none;
+.pg-card-dash {
+  display: block;
+  width: 20px;
+  height: 3px;
+  background-color: #00441b;
+  flex-shrink: 0;
 }
-.program-learn-btn {
-  display: none;
+
+.pg-page .pg-card-format {
+  margin: 0.25rem 0 0;
+  padding-left: calc(20px + 0.6rem);
+  font-size: 0.95rem;
+  color: #5d6b63;
 }
-@media (max-width: 768px) {
-  .programs-hero {
-    height: 350px;
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .pg-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .pg-section {
+    padding: 3rem 1.5rem 4rem;
   }
 
-  .programs-hero h1 {
-    font-size: 2.5rem;
-  }
-
-  .programs-hero p {
-    font-size: 1.1rem;
-  }
-
-  .programs-hero .hero-overlay {
-    padding: 0 20px 35px;
-  }
-
-  .programs-container {
-    padding: 2rem 1rem;
-  }
-
-  .real-world-section h2 {
-    font-size: 1.8rem;
-  }
-
-  .programs-grid {
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-  }
-
-  .program-card {
-    height: 400px;
-  }
-
-  .program-card-content {
-    padding: 2rem 1.5rem;
-  }
-
-  .program-title {
-    font-size: 2rem;
+  .pg-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 480px) {
-  .programs-hero {
-    height: 280px;
+  .pg-section {
+    padding: 2.5rem 1.25rem 3.5rem;
   }
 
-  .programs-hero h1 {
-    font-size: 1.8rem;
-  }
-
-  .programs-hero p {
-    font-size: 1rem;
-  }
-
-  .programs-hero .hero-overlay {
-    padding: 0 15px 25px;
-  }
-
-  .programs-grid {
+  .pg-grid {
     grid-template-columns: 1fr;
-    gap: 1rem;
   }
 
-  .real-world-section h2 {
-    font-size: 1.4rem;
-  }
-
-  .program-card {
-    height: 350px;
-  }
-
-  .program-card-content {
-    padding: 1.5rem 1rem;
-  }
-
-  .program-title {
-    font-size: 1.6rem;
-  }
-
-  .program-info {
-    font-size: 1rem;
-  }
-
-  .program-specialties,
-  .program-format {
-    font-size: 1rem;
+  .pg-card-media {
+    aspect-ratio: 4 / 3;
   }
 }

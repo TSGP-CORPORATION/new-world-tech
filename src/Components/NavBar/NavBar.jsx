@@ -109,6 +109,19 @@ const NavBar = () => {
               <>
                 <div className="nav-item-label">
                   <p>{item.label}</p>
+                  <svg
+                    className="nav-chevron"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
                 </div>
                 <div className="submenu">
                   {item.submenu.map((subitem, subindex) => (

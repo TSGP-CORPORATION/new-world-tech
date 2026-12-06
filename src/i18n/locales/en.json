@@ -1,9 +1,11 @@
 {
   "header": {
     "schoolName": "New World Technology Vocational Training",
-    "applyNow": "Apply Now"
+    "applyNow": "Apply Now",
+    "viewPrograms": "View our programs"
   },
   "hero": {
+    "heading": "We are New World Technology",
     "slides": [
       {
         "title": "Renewable Energy",
@@ -94,13 +96,23 @@
   },
   "home": {
     "tagline": "Empowering the next gen in Engineering! 💡 Hands-on training for high-paying careers in tech, electrical & solar. Join us!",
+    "programsIntro": "Train for the careers that power Cameroon's future. From solar installation and electrical engineering to web design and digital marketing, every program puts real equipment in your hands and builds the skills employers look for.",
     "ourPrograms": "Our Programs",
     "viewAllPrograms": "View All Programs"
   },
   "features": {
     "certification": "Industry-Recognised Qualifications",
+    "certificationDesc": "Finish your program with a recognised qualification and a structured internship with our industry partners.",
+    "certificationStat": "6",
+    "certificationStatLabel": "Industry partners",
     "practical": "100% Practical",
-    "flexible": "Self-Paced and Flexible"
+    "practicalDesc": "You spend your time in the workshop, wiring, installing and troubleshooting on real equipment, not just reading about it.",
+    "practicalStat": "100%",
+    "practicalStatLabel": "Hands-on training",
+    "flexible": "Self-Paced and Flexible",
+    "flexibleDesc": "Study at a pace that works for you, with tuition payable in installments so your training fits your life and your budget.",
+    "flexibleStat": "3",
+    "flexibleStatLabel": "Payment installments per semester"
   },
   "history": {
     "heroLabel": "Our Journey",
@@ -190,6 +202,9 @@
     "cctvSurveillance": "CCTV & Surveillance",
     "gpsSystems": "GPS Systems",
     "contactInfo": "Contact Us",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "hoursLabel": "Hours",
     "location": "Yaoundé, Centre Region, Cameroon",
     "phone": "+237 678 58 78 61 ,  +237 640 91 96 99",
     "email": "nwtvtinstitute@gmail.com",
@@ -563,7 +578,7 @@
         "role": "Founder & CEO",
         "bio": "Mr. Fuh Rene Che, Founder and CEO of New World Technology Vocational Training Institute in Yaoundé, is a seasoned engineering professional and a leading voice in practical technology education in Cameroon. An expert in solar energy systems, surveillance camera technology, and industrial electrical wiring, he has built a distinguished career rooted in innovation, technical mastery, and a passion for youth empowerment. Mr. Che served for five years at ICT University, where he contributed as Chief Electrical Engineer and Lecturer in the Renewable Energy Department. During his tenure, he worked under the leadership of respected academics such as Prof. Jeah Emmanuel Pondi, Rev. Prof. Anyambod Emmanuel Anya, and Prof. Pierre Fonkoua, further solidifying his commitment to academic excellence and technical advancement. With a bold vision to transform the future of engineering education, Mr. Fuh Rene Che leads with purpose, integrity, and an unwavering belief that practical skills and innovation are the key drivers of tomorrow's opportunities. Through his leadership, the institute continues to shape a new generation of skilled, confident, and industry-ready professionals prepared to meet the demands of an evolving world.",
         "email": "nwtvtinstitute@gmail.com",
-        "image":"/founder.jpeg",
+        "image": "/founder.jpeg",
         "linkedin": ""
       }
     ],

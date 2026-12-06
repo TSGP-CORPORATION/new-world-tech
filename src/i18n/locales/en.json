@@ -218,13 +218,13 @@
   "admissions": {
     "heroLabel": "Join Our Community",
     "heroTitle": "Admissions",
-    "heroYear": "2025 – 2026",
+    "heroYear": "2026 – 2027",
     "heroSubtitle": "Your journey to a professional career begins here. Applications are now open for the new academic year.",
     "startApplication": "Start Your Application",
     "chatWhatsapp": "Chat on WhatsApp",
     "strip": {
       "admissionPeriodLabel": "Admission Period",
-      "admissionPeriod": "June – October 2025",
+      "admissionPeriod": "June – October 2026",
       "officeHoursLabel": "Office Hours",
       "officeHours": "Mon–Fri: 8:00 AM – 5:00 PM",
       "locationLabel": "Campus Location",
@@ -234,7 +234,7 @@
     },
     "programsLabel": "Programs Open for Admission",
     "programsTitle": "Choose Your Program",
-    "programsSub": "All programs below are currently accepting applications for the 2025–2026 academic year. Spots are limited — apply early.",
+    "programsSub": "All programs below are currently accepting applications for the 2026–2027 academic year. Spots are limited — apply early.",
     "badgeOpen": "Accepting Applications",
     "badgeFull": "Fully Enrolled",
     "intake": "Intake",
@@ -243,42 +243,42 @@
       {
         "name": "Computer Science & IT",
         "duration": "12 months",
-        "intake": "September 2025",
+        "intake": "September 2026",
         "spots": 30,
         "open": true
       },
       {
         "name": "Renewable Energy",
         "duration": "12 months",
-        "intake": "September 2025",
+        "intake": "September 2026",
         "spots": 25,
         "open": true
       },
       {
         "name": "Electrical Engineering",
         "duration": "12 months",
-        "intake": "September 2025",
+        "intake": "September 2026",
         "spots": 25,
         "open": true
       },
       {
         "name": "Graphic Design & Web Design",
         "duration": "12 months",
-        "intake": "September 2025",
+        "intake": "September 2026",
         "spots": 30,
         "open": true
       },
       {
         "name": "Digital Marketing",
         "duration": "12 months",
-        "intake": "October 2025",
+        "intake": "October 2026",
         "spots": 30,
         "open": false
       },
       {
         "name": "CCTV & GPS Surveillance",
         "duration": "12 months",
-        "intake": "September 2025",
+        "intake": "September 2026",
         "spots": 20,
         "open": true
       }

@@ -218,13 +218,13 @@
   "admissions": {
     "heroLabel": "Rejoignez Notre Communauté",
     "heroTitle": "Admissions",
-    "heroYear": "2025 – 2026",
+    "heroYear": "2026 – 2027",
     "heroSubtitle": "Votre parcours vers une carrière professionnelle commence ici. Les candidatures sont ouvertes pour la nouvelle année académique.",
     "startApplication": "Démarrer ma Candidature",
     "chatWhatsapp": "Discuter sur WhatsApp",
     "strip": {
       "admissionPeriodLabel": "Période d'Admission",
-      "admissionPeriod": "Juin – Octobre 2025",
+      "admissionPeriod": "Juin – Octobre 2026",
       "officeHoursLabel": "Heures de Bureau",
       "officeHours": "Lun–Ven: 8h00 – 17h00",
       "locationLabel": "Emplacement du Campus",
@@ -234,7 +234,7 @@
     },
     "programsLabel": "Programmes Ouverts aux Admissions",
     "programsTitle": "Choisissez Votre Programme",
-    "programsSub": "Tous les programmes ci-dessous acceptent actuellement des candidatures pour l'année académique 2025–2026. Les places sont limitées — postulez tôt.",
+    "programsSub": "Tous les programmes ci-dessous acceptent actuellement des candidatures pour l'année académique 2026–2027. Les places sont limitées — postulez tôt.",
     "badgeOpen": "Candidatures Acceptées",
     "badgeFull": "Complet",
     "intake": "Rentrée",
@@ -243,42 +243,42 @@
       {
         "name": "Informatique & Technologie",
         "duration": "12 mois",
-        "intake": "Septembre 2025",
+        "intake": "Septembre 2026",
         "spots": 30,
         "open": true
       },
       {
         "name": "Énergie Renouvelable",
         "duration": "12 mois",
-        "intake": "Septembre 2025",
+        "intake": "Septembre 2026",
         "spots": 25,
         "open": true
       },
       {
         "name": "Génie Électrique",
         "duration": "12 mois",
-        "intake": "Septembre 2025",
+        "intake": "Septembre 2026",
         "spots": 25,
         "open": true
       },
       {
         "name": "Design Graphique & Web",
         "duration": "12 mois",
-        "intake": "Septembre 2025",
+        "intake": "Septembre 2026",
         "spots": 30,
         "open": true
       },
       {
         "name": "Marketing Numérique",
         "duration": "12 mois",
-        "intake": "Octobre 2025",
+        "intake": "Octobre 2026",
         "spots": 30,
         "open": false
       },
       {
         "name": "CCTV & Surveillance GPS",
         "duration": "12 mois",
-        "intake": "Septembre 2025",
+        "intake": "Septembre 2026",
         "spots": 20,
         "open": true
       }

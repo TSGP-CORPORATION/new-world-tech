@@ -11,7 +11,9 @@
 .ld-hero {
   position: relative;
   width: 100%;
-  height: clamp(300px, 38vw, 440px);
+  min-height: clamp(280px, min(38vw, 60vh), 440px);
+  padding: 3rem 0;
+  box-sizing: border-box;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -25,6 +27,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: var(--hero-focus, 50% 35%);
 }
 
 .ld-hero-content {
@@ -256,5 +259,24 @@
 @media (prefers-reduced-motion: reduce) {
   .ld-profile {
     animation: none;
+  }
+}
+
+/* ---------- Hero: responsive safety ---------- */
+.ld-page .ld-hero-content h1 {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 480px) {
+  .ld-hero {
+    padding: 2.25rem 0;
+  }
+}
+
+/* short landscape screens (phones turned sideways) */
+@media (orientation: landscape) and (max-height: 500px) {
+  .ld-hero {
+    min-height: 240px;
+    padding: 2rem 0;
   }
 }

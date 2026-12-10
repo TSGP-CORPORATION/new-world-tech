@@ -6,7 +6,8 @@
 .history-hero {
   position: relative;
   width: 100%;
-  height: 500px;
+  min-height: clamp(300px, min(40vw, 60vh), 500px);
+  box-sizing: border-box;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -20,6 +21,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: var(--hero-focus, 50% 35%);
   z-index: 1;
 }
 
@@ -252,7 +254,7 @@
 
 @media (max-width: 768px) {
   .history-hero {
-    height: 380px;
+    min-height: 300px;
   }
 
   .history-hero-content {
@@ -294,7 +296,7 @@
 
 @media (max-width: 480px) {
   .history-hero {
-    height: 300px;
+    min-height: 280px;
   }
 
   .history-hero-content {
@@ -357,5 +359,12 @@
 
   .history-intro-text p {
     font-size: 1rem;
+  }
+}
+
+/* short landscape screens (phones turned sideways) */
+@media (orientation: landscape) and (max-height: 500px) {
+  .history-hero {
+    min-height: 240px;
   }
 }

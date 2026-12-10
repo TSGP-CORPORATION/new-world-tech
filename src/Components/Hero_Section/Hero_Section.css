@@ -10,6 +10,9 @@
   position: relative;
   width: 100%;
   height: 100vh;
+  height: 100svh;      /* correct height on phones with a moving address bar */
+  min-height: 420px;
+  max-height: 960px;
   overflow: hidden;
   font-family: 'Barlow', sans-serif;
   background-color: #000000;
@@ -26,7 +29,7 @@
   position: absolute;
   inset: 0;
   background-size: cover;
-  background-position: center;
+  background-position: center 35%;
   /* Dims the picture itself so the heading stays readable.
      No separate overlay layer, so nothing can sit on top and cause a band. */
   filter: brightness(0.65);
@@ -70,6 +73,7 @@
   width: 90%;
   max-width: 1000px;
   text-align: center;
+  overflow-wrap: break-word;
   font-family: 'Barlow', sans-serif;
   font-weight: 900;
   font-size: clamp(2.5rem, 8vw, 6.5rem);
@@ -145,20 +149,53 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width: 768px) {
+  /* icons move to a row under the heading so they never overlap it */
   .nwt-hero-socials {
-    right: 1rem;
-    gap: 1.1rem;
+    top: auto;
+    right: auto;
+    left: 50%;
+    bottom: 5.25rem;
+    transform: translateX(-50%);
+    flex-direction: row;
+    gap: 1.4rem;
   }
 
   .nwt-hero-socials a {
-    width: 24px;
-    height: 24px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .nwt-hero-scroll {
+    bottom: 1.25rem;
   }
 }
 
 @media (max-width: 480px) {
   .nwt-hero-heading {
-    width: 78%;
+    width: 86%;
+  }
+}
+
+/* short landscape screens: icons go back to the side so everything fits */
+@media (orientation: landscape) and (max-height: 500px) {
+  .nwt-hero-heading {
+    font-size: clamp(1.8rem, 5vw, 3rem);
+  }
+
+  .nwt-hero-socials {
+    top: 50%;
+    right: 1rem;
+    left: auto;
+    bottom: auto;
+    transform: translateY(-50%);
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .nwt-hero-scroll {
+    bottom: 0.5rem;
+    width: 36px;
+    height: 36px;
   }
 }
 
